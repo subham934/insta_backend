@@ -17,3 +17,4 @@
     => following
     
 
+edge collection says the relation between two users , who follows who, 
